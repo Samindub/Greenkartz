@@ -1,0 +1,13 @@
+# Greenkart
+
+> Greenkart Pvt Ltd is a Sri Lankan company selling organic herbal supplements, starting with Heenbovitiya (Phyllanthus niruri) capsules and powder, with worldwide delivery. Orders are taken by WhatsApp and email, and price and delivery are confirmed before payment.
+
+## Pages
+- [Home](https://www.greenkartz.com/): overview, how ordering works, FAQ.
+- [Heenbovitiya capsules and powder](https://www.greenkartz.com/heenbovitiya.html): the product, the herb and product questions.
+- [Ordering and shipping](https://www.greenkartz.com/ordering-and-shipping.html): what to send, worldwide delivery, wholesale.
+- [About](https://www.greenkartz.com/about.html): who Greenkart is.
+- [Contact](https://www.greenkartz.com/contact.html): WhatsApp +94 75 707 1829, hello@greenkartz.com.
+
+## Notes
+- Food supplements. No medical claims are made. Customers should speak to a doctor or pharmacist before use.
